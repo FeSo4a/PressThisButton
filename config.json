@@ -1,0 +1,8 @@
+{
+  "name": "按！",
+  "version": "v1.0.0",
+  "loggings": {
+    "level": "debug",
+    "file": "../log/log.log"
+  }
+}

@@ -1,0 +1,212 @@
+INFO:root:Init...
+INFO:root:Init...
+WARNING:root:No save
+INFO:root:Init...
+WARNING:root:No save
+INFO:root:Init...
+WARNING:root:No save
+INFO:root:Init...
+INFO:root:Load save: 26
+INFO:root:Init...
+INFO:root:Load save: 26
+INFO:root:Init...
+INFO:root:Load save: 56
+INFO:root:Init...
+INFO:root:Load save: 66
+INFO:root:Init...
+INFO:root:Load save: 66
+INFO:root:Init...
+INFO:root:Load save: 113
+INFO:root:Init...
+INFO:root:Load save: 123
+DEBUG:root:Save: 124
+DEBUG:root:Save: 125
+DEBUG:root:Save: 126
+DEBUG:root:Save: 127
+DEBUG:root:Save: 128
+DEBUG:root:Save: 129
+DEBUG:root:Save: 130
+DEBUG:root:Save: 131
+DEBUG:root:Save: 132
+INFO:root:Init...
+INFO:root:Load save: 132
+DEBUG:root:Save: 133
+DEBUG:root:Save: 134
+DEBUG:root:Save: 135
+DEBUG:root:Save: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 3
+DEBUG:root:Save: 4
+DEBUG:root:Save: 5
+DEBUG:root:Save: 6
+DEBUG:root:Save: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 3
+DEBUG:root:Save: 4
+DEBUG:root:Save: 5
+DEBUG:root:Save: 6
+DEBUG:root:Save: 7
+DEBUG:root:Save: 8
+DEBUG:root:Save: 9
+DEBUG:root:Save: 10
+DEBUG:root:Save: 11
+DEBUG:root:Save: 12
+DEBUG:root:Save: 13
+DEBUG:root:Save: 14
+DEBUG:root:Save: 15
+DEBUG:root:Save: 16
+DEBUG:root:Save: 17
+DEBUG:root:Save: 18
+DEBUG:root:Save: 19
+DEBUG:root:Save: 20
+DEBUG:root:Save: 21
+DEBUG:root:Save: 22
+DEBUG:root:Save: 23
+DEBUG:root:Save: 24
+DEBUG:root:Save: 25
+DEBUG:root:Save: 26
+DEBUG:root:Save: 27
+DEBUG:root:Save: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 3
+DEBUG:root:Save: 4
+DEBUG:root:Save: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 3
+DEBUG:root:Save: 4
+DEBUG:root:Save: 5
+DEBUG:root:Save: 6
+DEBUG:root:Save: 7
+DEBUG:root:Save: 8
+DEBUG:root:Save: 9
+DEBUG:root:Save: 10
+DEBUG:root:Save: 11
+DEBUG:root:Save: 12
+DEBUG:root:Save: 13
+DEBUG:root:Save: 14
+DEBUG:root:Save: 15
+DEBUG:root:Save: 16
+DEBUG:root:Save: 17
+DEBUG:root:Save: 18
+DEBUG:root:Save: 19
+DEBUG:root:Save: 20
+DEBUG:root:Save: 21
+DEBUG:root:Save: 22
+DEBUG:root:Save: 23
+DEBUG:root:Save: 24
+DEBUG:root:Save: 25
+DEBUG:root:Save: 26
+DEBUG:root:Save: 27
+DEBUG:root:Save: 28
+DEBUG:root:Save: 29
+DEBUG:root:Save: 30
+DEBUG:root:Save: 31
+DEBUG:root:Save: 32
+DEBUG:root:Save: 33
+DEBUG:root:Save: 34
+DEBUG:root:Save: 35
+DEBUG:root:Save: 36
+DEBUG:root:Save: 37
+DEBUG:root:Save: 38
+DEBUG:root:Save: 39
+DEBUG:root:Save: 40
+DEBUG:root:Save: 41
+INFO:root:Init...
+INFO:root:Load save: 41
+DEBUG:root:Save: 42
+DEBUG:root:Save: 43
+DEBUG:root:Backup: 43
+DEBUG:root:Save: 44
+DEBUG:root:Save: 45
+DEBUG:root:Save: 46
+DEBUG:root:Save: 47
+DEBUG:root:Save: 48
+DEBUG:root:Save: 49
+DEBUG:root:Save: 0
+DEBUG:root:Load: 43
+DEBUG:root:Save: 44
+DEBUG:root:Save: 45
+DEBUG:root:Save: 46
+DEBUG:root:Backup: 46
+DEBUG:root:Save: 47
+DEBUG:root:Save: 48
+DEBUG:root:Save: 49
+DEBUG:root:Save: 50
+DEBUG:root:Load: 46
+DEBUG:root:Save: 47
+DEBUG:root:Save: 48
+DEBUG:root:Save: 49
+DEBUG:root:Save: 50
+DEBUG:root:Save: 51
+DEBUG:root:Save: 0
+DEBUG:root:Load: 46
+DEBUG:root:Save: 47
+DEBUG:root:Save: 48
+INFO:root:Init...
+INFO:root:Load save: 48
+INFO:root:Init...
+INFO:root:Load save: 48
+INFO:root:Init...
+INFO:root:Load save: 48
+INFO:root:Init...
+INFO:root:Load save: 48
+DEBUG:root:Save: 49
+DEBUG:root:Save: 50
+DEBUG:root:Save: 51
+DEBUG:root:Save: 52
+DEBUG:root:Save: 53
+DEBUG:root:Backup: 53
+DEBUG:root:Load: 53
+DEBUG:root:Save: 54
+DEBUG:root:Save: 55
+DEBUG:root:Save: 56
+DEBUG:root:Save: 57
+DEBUG:root:Save: 58
+DEBUG:root:Save: 59
+DEBUG:root:Load: 53
+DEBUG:root:Save: 54
+DEBUG:root:Save: 55
+DEBUG:root:Save: 56
+DEBUG:root:Save: 57
+DEBUG:root:Load: 53
+DEBUG:root:Save: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 3
+DEBUG:root:Load: 53
+DEBUG:root:Save: 0
+DEBUG:root:Backup: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 0
+INFO:root:Init...
+INFO:root:Load save: 0
+DEBUG:root:Backup: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 3
+DEBUG:root:Save: 4
+DEBUG:root:Save: 5
+DEBUG:root:Save: 6
+DEBUG:root:Save: 7
+DEBUG:root:Save: 8
+DEBUG:root:Save: 9
+DEBUG:root:Save: 10
+DEBUG:root:Save: 11
+DEBUG:root:Save: 12
+DEBUG:root:Save: 13
+DEBUG:root:Save: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 3
+DEBUG:root:Save: 4
+DEBUG:root:Load: 0
+DEBUG:root:Save: 1
+DEBUG:root:Save: 2
+DEBUG:root:Save: 3
+DEBUG:root:Save: 4
+DEBUG:root:Load: 0
